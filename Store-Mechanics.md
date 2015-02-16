@@ -6,7 +6,7 @@ All parent items using these child items are now decreased in the amount of the 
 
 1. Iterate through all parent items
 2. Iterate through all parent child items
-3. If parentchild item == ITEM, deduct parent item price by child price, break out of #2
+3. If parentchild item == ITEM && parentchild item Isn't Accounted for, deduct parent item price by child price, break out of #2
 
 ## Bought Parent Item
 (Decrease ADC gold by price of item, add to inventory)
