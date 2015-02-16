@@ -1,3 +1,5 @@
+Everytime an item is bought, look through ALL items and calculate their costs based on inventory.
+When they buy, 
 # Buying Items
 ## Bought Child Item
 (Decrease ADC gold by price of item, add to inventory)
